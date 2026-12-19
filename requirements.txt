@@ -1,0 +1,13 @@
+customtkinter>=6.0,<7
+edge-tts>=7.0,<8
+google-genai>=3.6.1,<4
+mss>=10,<11
+numpy>=2,<3
+Pillow>=13,<14
+pygame-ce>=2.5,<3
+pystray>=0.19,<1
+python-dotenv>=1.0,<2
+pywin32>=306,<313
+sounddevice>=0.5,<1
+SpeechRecognition>=3.17,<4
+pytest>=9,<10
